@@ -391,15 +391,12 @@ def main():
                     f'| Capability Filament package | {sk_fil} | One-to-one Filament 5 resources, schemas, tables, infolists, widgets, and actions ([foundation](https://github.com/liberusoftware/module-boilerplate-filament) · [catalog](../../../modules/skeletons/laravel-filament.md)) |',
                     f'| Authoritative domain owner | [Core plan](../core/{stem}.md) · [API plan](../api/{stem}.md) | Domain actions, queries, policies, and persistence |',
                     '',
-                    '### Filament 5 feature and surface matrix',
+                    '### Declared capability scope',
                     '',
-                    '| Feature / aspect | Filament 5 resource, schema, table, infolist & widget contract | Policy, tenant scope & action delegation |',
-                    '| --- | --- | --- |',
+                    'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                 ]
                 for lbl in labels:
-                    fil_lines.append(
-                        f'| **{safe(lbl)}** | Provide a dedicated Filament 5 table column/filter, form schema section, infolist entry, or header/table action for `{safe(lbl.lower())}`. | Authorize via the core policy and current workspace/tenant before rendering or executing the domain action; never bypass domain actions with raw model saves. |'
-                    )
+                    fil_lines.append(f'- **{safe(lbl)}**')
                 fil_lines += ['']
                 fil_lines += render_source_evidence_block(
                     ev, include_routes=False, extra_title='Filament class', extra_links=ev['filament_links']
@@ -423,15 +420,12 @@ def main():
                     f'| Livewire & default views contract | [LIVEWIRE.md](../../../standards/LIVEWIRE.md) · [THEMES.md](../../../standards/THEMES.md) | Namespaced `resources/views` defaults resolved after active/parent theme overrides |',
                     f'| Authoritative domain owner | [Core plan](../core/{stem}.md) · [API plan](../api/{stem}.md) | Domain actions, queries, policies, and persistence |',
                     '',
-                    '### Livewire 4 feature and component matrix',
+                    '### Declared capability scope',
                     '',
-                    '| Feature / aspect | Livewire 4 component & locked/typed state contract | Validation, domain delegation & recovery UX |',
-                    '| --- | --- | --- |',
+                    'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                 ]
                 for lbl in labels:
-                    lw_lines.append(
-                        f'| **{safe(lbl)}** | Expose a focused Livewire 4 component and namespaced Blade default view for `{safe(lbl.lower())}` with minimal non-sensitive public properties and `#[Locked]` identifiers. | Re-authorize actor/tenant context on every call, validate form inputs, invoke the core action/query, and render accessible loading, conflict, and error states. |'
-                    )
+                    lw_lines.append(f'- **{safe(lbl)}**')
                 lw_lines += ['']
                 lw_lines += render_source_evidence_block(
                     ev, include_routes=False, extra_title='Livewire / view', extra_links=ev['livewire_links']
@@ -457,15 +451,12 @@ def main():
                     f'| Capability React Inertia module skeleton | {sk_react} | Reusable Inertia React pages, hooks, forms, and framework-independent React UI ([foundation](https://github.com/liberusoftware/module-boilerplate-react-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-react.md)) |',
                     f'| Shared React reuse | [Next.js plan](../nextjs/{stem}.md) · [Core plan](../core/{stem}.md) · [API plan](../api/{stem}.md) | Share presentational React components and DTO types with Next.js while keeping Inertia navigation/forms in this adapter |',
                     '',
-                    '### React 19.2 + Inertia 3 feature and component matrix',
+                    '### Declared capability scope',
                     '',
-                    '| Feature / aspect | Inertia React page, shared component & hook contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |',
-                    '| --- | --- | --- |',
+                    'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                 ]
                 for lbl in labels:
-                    react_lines.append(
-                        f'| **{safe(lbl)}** | Render `{safe(lbl.lower())}` with typed Inertia page props (`resources/js/Pages`) and framework-neutral React components (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); map validation (422), conflict (409/412), and pending operations without losing draft state. |'
-                    )
+                    react_lines.append(f'- **{safe(lbl)}**')
                 react_lines += ['']
                 react_lines += render_source_evidence_block(ev, include_routes=True)
                 updated = upsert_block(updated, LAYER_START, LAYER_END, '\n'.join(react_lines))
@@ -489,15 +480,12 @@ def main():
                     f'| Capability Vue Inertia module skeleton | {sk_vue} | Reusable Inertia Vue SFC pages, composables, forms, and framework-independent Vue UI ([foundation](https://github.com/liberusoftware/module-boilerplate-vue-inertia) · [catalog](../../../modules/skeletons/laravel-inertia-vue.md)) |',
                     f'| Shared Vue reuse | [Nuxt plan](../nuxt/{stem}.md) · [Core plan](../core/{stem}.md) · [API plan](../api/{stem}.md) | Share presentational Vue SFCs and DTO types with Nuxt 4 while keeping Inertia navigation/forms in this adapter |',
                     '',
-                    '### Vue 3 + Inertia 3 feature and component matrix',
+                    '### Declared capability scope',
                     '',
-                    '| Feature / aspect | Inertia Vue SFC page, shared component & composable contract | Backend handler (Laravel PHP / Go / Rust), `useForm` mutation & recovery contract |',
-                    '| --- | --- | --- |',
+                    'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                 ]
                 for lbl in labels:
-                    vue_lines.append(
-                        f'| **{safe(lbl)}** | Render `{safe(lbl.lower())}` with `<script setup lang="ts">` Inertia page props (`resources/js/Pages`) and reusable Vue primitives (`resources/js/Components`). | Submit commands via Inertia `useForm`/`router` to session/CSRF routes (Laravel PHP, Laravel Go, or Laravel Rust); preserve drafts, focus invalid fields, and surface conflicts clearly. |'
-                    )
+                    vue_lines.append(f'- **{safe(lbl)}**')
                 vue_lines += ['']
                 vue_lines += render_source_evidence_block(ev, include_routes=True)
                 updated = upsert_block(updated, LAYER_START, LAYER_END, '\n'.join(vue_lines))
@@ -519,15 +507,12 @@ def main():
                     f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (or `/api/v1` parity on `project-{slug}-laravel-go` / `project-{slug}-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) publishing versioned `/api/v1` endpoints ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/{stem}.md)) |',
                     f'| Capability Nuxt module skeleton | {sk_nuxt} | Reusable Nuxt 4 components, composables, and typed DTO parsers ([foundation](https://github.com/liberusoftware/module-boilerplate-nuxt) · [catalog](../../../modules/skeletons/nuxt-vue.md)) |',
                     '',
-                    '### Nuxt 4 feature, SSR, and API integration matrix',
+                    '### Declared capability scope',
                     '',
-                    '| Feature / aspect | Nuxt 4 page, Vue component & composable contract | SSR cache isolation, `$fetch` command & recovery contract |',
-                    '| --- | --- | --- |',
+                    'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                 ]
                 for lbl in labels:
-                    nuxt_lines.append(
-                        f'| **{safe(lbl)}** | Expose composable and Vue 3 component for `{safe(lbl.lower())}` using validated DTOs from `shared/`; share framework-neutral Vue UI with [Vue Inertia](../vue/{stem}.md). | Use actor/tenant-scoped `useFetch`/`useAsyncData` keys (`private, no-store` default for authenticated reads) and `$fetch` mutations against `project-{slug}-laravel-api`. |'
-                    )
+                    nuxt_lines.append(f'- **{safe(lbl)}**')
                 nuxt_lines += ['']
                 nuxt_lines += render_source_evidence_block(ev, include_routes=True)
                 updated = upsert_block(updated, LAYER_START, LAYER_END, '\n'.join(nuxt_lines))
@@ -551,15 +536,12 @@ def main():
                         f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (or `/api/v1` parity on `project-{slug}-laravel-go` / `project-{slug}-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/{stem}.md)) |',
                         f'| Capability Next.js module skeleton | {sk_next} | Reusable Server/Client React components and typed DTO helpers ([foundation](https://github.com/liberusoftware/module-boilerplate-nextjs) · [catalog](../../../modules/skeletons/next-react.md)) |',
                         '',
-                        '### Next.js feature and component matrix',
+                        '### Declared capability scope',
                         '',
-                        '| Feature / aspect | Server & Client Component boundary | API transport, caching & recovery contract |',
-                        '| --- | --- | --- |',
+                        'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                     ]
                     for lbl in labels:
-                        next_lines.append(
-                            f'| **{safe(lbl)}** | Server Component fetches authorized `{safe(lbl.lower())}` DTOs; Client Component (`\'use client\'`) handles interaction, focus, and form state. | Call `project-{slug}-laravel-api` with `cache: \'no-store\'` default; map 401/403/409/412/422/429 and preserve user drafts on error. |'
-                        )
+                        next_lines.append(f'- **{safe(lbl)}**')
                     updated = upsert_block(orig, LAYER_START, LAYER_END, '\n'.join(next_lines))
                     if updated != orig:
                         next_path.write_text(updated)
@@ -580,15 +562,12 @@ def main():
                     f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (or `/api/v1` parity on `project-{slug}-laravel-go` / `project-{slug}-laravel-rust`) | Authoritative HTTP composition root (Laravel PHP, Go, or Rust) ([backend guide](../../../guides/LARAVEL-API-BACKENDS.md) · [API plan](../api/{stem}.md)) |',
                     f'| Capability React Native module skeleton | {sk_rn} | Metro-compatible TypeScript mobile screens, hooks, and DTO validators ([foundation](https://github.com/liberusoftware/module-boilerplate-react-native) · [catalog](../../../modules/skeletons/mobile-react.md)) |',
                     '',
-                    '### React Native + Expo feature and mobile screen matrix',
+                    '### Declared capability scope',
                     '',
-                    '| Feature / aspect | Native iOS / Android screen, navigation & accessibility | Typed API client, SecureStore & offline/retry recovery |',
-                    '| --- | --- | --- |',
+                    'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                 ]
                 for lbl in labels:
-                    rn_lines.append(
-                        f'| **{safe(lbl)}** | Progressive mobile list/detail/sheet flow for `{safe(lbl.lower())}` with safe areas, touch-target sizing, screen-reader labels, and validated deep links. | Call `project-{slug}-laravel-api` via injected session-scoped client; isolate local drafts by account/workspace, and reconcile timeouts with `Idempotency-Key` before retry. |'
-                    )
+                    rn_lines.append(f'- **{safe(lbl)}**')
                 rn_lines += ['']
                 rn_lines += render_source_evidence_block(ev, include_routes=True)
                 updated = upsert_block(orig, LAYER_START, LAYER_END, '\n'.join(rn_lines))
@@ -614,15 +593,12 @@ def main():
                     f'| Dart desktop (`Linux` / `macOS` / `Windows`) | [`project-{slug}-dart-desktop`](https://github.com/liberusoftware/project-{slug}-dart-desktop) | {sk_dd} | [dart-desktop.md](../../wayfinders/dart-desktop.md) · [DART.md](../../../guides/presentation/DART.md) · [catalog](../../../modules/skeletons/dart-desktop.md) |',
                     f'| Shared product API backend | [`project-{slug}-laravel-api`](https://github.com/liberusoftware/project-{slug}-laravel-api) (or `/api/v1` parity on `project-{slug}-laravel-go` / `project-{slug}-laravel-rust`) | [API plan](../api/{stem}.md) · [Core plan](../core/{stem}.md) | [LARAVEL-API-BACKENDS.md](../../../guides/LARAVEL-API-BACKENDS.md) · [Laravel Go](../../../standards/LARAVEL-GO.md) · [Laravel Rust](../../../standards/LARAVEL-RUST.md) |',
                     '',
-                    '### Feature and aspect matrix across mobile and desktop hosts',
+                    '### Declared capability scope',
                     '',
-                    '| Feature / aspect | Mobile touch & adaptive widgets (`-mobile-flutter`, `-dart-mobile`) | Desktop windowed, keyboard & export workflows (`-dart-desktop`) | Typed Dart DTO, repository & offline/conflict recovery |',
-                    '| --- | --- | --- | --- |',
+                    'Feature names are scope labels. Map them to actual adapter surfaces only when a matching action, query, DTO or UI source is verified.',
                 ]
                 for lbl in labels:
-                    fl_lines.append(
-                        f'| **{safe(lbl)}** | Adaptive mobile cards/sheets for `{safe(lbl.lower())}` with safe areas, semantic labels, platform back navigation, and foreground state refresh. | Resizable desktop split-pane/table workspace for `{safe(lbl.lower())}` with keyboard focus traversal, shortcuts, multi-window draft safety, and authorized print/export. | Checked Dart `fromJson` DTOs over `project-{slug}-laravel-api`; platform-secure token storage, account-isolated draft queues, and idempotent retry/conflict handling. |'
-                    )
+                    fl_lines.append(f'- **{safe(lbl)}**')
                 fl_lines += ['']
                 fl_lines += render_source_evidence_block(ev, include_routes=True)
                 updated = upsert_block(orig, LAYER_START, LAYER_END, '\n'.join(fl_lines))
