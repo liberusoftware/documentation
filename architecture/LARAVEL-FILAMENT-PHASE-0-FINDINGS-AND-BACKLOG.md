@@ -324,3 +324,6 @@ The machine-readable structural inventory is [`architecture/data/boilerplate-mod
 
 
 The legacy `TeamsPermission` middleware is not registered in Boilerplate, but CRM's AppPanelProvider does register it in the App panel. CRM's `config/permissions.php` uses snake-case names such as `view_contact`; the middleware looks for colon/case names such as `view:Contact` and allows the request when the permission record is absent. CRM's separate resource trait checks snake-case permissions, which may protect resources that use it, but any discovered resource without that trait relies on an ineffective middleware. The no-current-team branch also allows the request. Treat this as an active authorization conformance defect requiring resource-by-resource tests, not a runtime-confirmed data breach.
+
+
+CRM's App panel calls a scanner that discovers `src/Filament/App/Resources` in every module directory without filtering against ModuleInventory. It reaches Meta/SSO/Twilio resources that import a missing `App\\Filament\\Concerns\\EnforcesResourcePermissions` trait; CRM has a differently namespaced trait. This is a concrete class-loading risk requiring a real App-panel boot test, not yet a reproduced fatal.
