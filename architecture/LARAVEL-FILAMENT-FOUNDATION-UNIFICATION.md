@@ -645,3 +645,35 @@ Move the common panel plugin resolution into `liberusoftware/module-manager-fila
 - ensure database activation, configuration overrides, required modules, dependency failures and Laravel package-discovery exclusions produce the same result for provider boot and panel registration.
 
 **Acceptance tests:** default-enabled feature module, default-disabled feature module, database-disabled module, database-enabled module, config-disabled module, required module, missing dependency, provider failure, duplicate plugin ID, and a Filament resource/page belonging to a disabled module. Run against both Admin and App panels. No disabled module may register a provider, plugin, resource, page, widget, route or menu entry unless an explicit documented exception exists.
+
+
+## 18. Composer autoload and host-overlay audit
+
+### 18.1 Non-standard root autoload mappings
+
+A full pass over the 16 Composer hosts found these non-standard root PSR-4/classmap overlays:
+
+| Host | Root PSR-4 overlays | Root classmap |
+|---|---|---|
+| Accounting ERP | `Liberu\\AccountingSdk\\ -> sdk/src/`; five `Liberu\\Themes\\*\\` namespaces -> `themes/*/src/` | `modules/organizations-teams/database/factories/` |
+| Billing | `App\\ -> modules/billing-application/src/`; `App\\Modules\\ -> modules/billing-extensions/src/`; Database factory/seeder namespaces remapped into billing-application | 40+ module source/factory/seeder paths across billing modules |
+| Browser Game | No non-standard PSR-4 overlay | 34 module and host source/factory/seeder paths, including both `modules/*/src` and `modules/*/host/src` |
+| CMS | Four `Liberu\\Cms\\*` namespaces mapped to local `modules/cms-*/src/` | None |
+| CRM | Five theme namespaces plus `Liberu\\CRM\\UnifiedConversations\\` and `Liberu\\CRM\\AIReceptionAndConversation\\` mapped to local modules | Wildcards `modules/*/src` and `modules/*/database/factories` |
+| Other inspected Composer hosts | No non-standard root PSR-4 overlays found | No root classmap found |
+
+This is not automatically wrong: Billing and Browser Game deliberately use a more host-centric/module-tree architecture, while Accounting ERP and CRM include theme and product overlays. However, the root classmaps can overlap package-level PSR-4 autoloaders, and CRM's wildcard can load source from every module whether its runtime provider is active or not. Before consolidation, generate a class-to-file map for each host and detect duplicate FQCNs, overlapping classmap/PSR-4 ownership, stale host folders, and local source that shadows a published package.
+
+### 18.2 Composer repository strategy is not yet uniform
+
+Pinned root Composer manifests declare different counts of custom repositories: Boilerplate 28, Accounting ERP 1, Automation 14, Billing 26, Browser Game 15, CRM 12, Ecommerce 23, Real Estate 18 and SAP 14; CMS, Control Panel, Genealogy, Maintenance, Music DAW and Social Network declare none in the inspected manifest. The private Platform host also declares none.
+
+The lockfile is the reproducible dependency snapshot, but the repository declarations determine where future resolution finds package metadata. The next audit pass must compare each repository URL/package identity against the package source URL recorded in `composer.lock`, identify duplicate or obsolete VCS declarations, and distinguish Packagist releases from direct Git sources. Do not centralize or remove repository declarations until every locked package has a replacement source path.
+
+### 18.3 Required autoload acceptance criteria
+
+1. Every FQCN has one canonical source file and one declared Composer autoload owner.
+2. Root host autoload maps only host-owned code, themes, and explicit compatibility shims; it must not broadly classmap package-owned module source without a documented reason.
+3. No stale `host/src` or local overlay shadows a separately versioned package.
+4. Classmap and PSR-4 discovery must be constrained to the active module inventory where runtime enablement is intended.
+5. CI generates and checks the FQCN/file map for duplicate declarations and namespace collisions across the 19 hosts.
