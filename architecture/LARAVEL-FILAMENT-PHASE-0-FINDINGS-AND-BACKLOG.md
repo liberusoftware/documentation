@@ -308,3 +308,6 @@ CI validation coverage is also uneven: only Ecommerce and SAP run `php artisan m
 - **Owner:** Module Manager maintainers + all fourteen host owners.
 - **Dependencies:** P0-C provider-discovery exclusions.
 - **Acceptance:** every Module Manager host runs `php artisan module:validate --strict` after Composer install and before tests/release; the command verifies provider discovery and module manifest constraints; failure blocks merge/release.
+
+
+The pinned product-module search also found two real feature-module examples in Ecommerce: `ecommerce-dropxl` and `ecommerce-printful`. Both are optional provider adapters, `module_type: feature`, `default_enabled: false`, and depend on provider-neutral `ecommerce-contracts`. This is a useful global-package/tenant-availability pattern. The complete product-module manifest inventory remains part of P1-B; do not assume these are the only feature modules until that inventory is complete.
