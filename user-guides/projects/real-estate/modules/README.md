@@ -4,7 +4,7 @@ End-user guides for each Real Estate module.
 
 | Module/task guide | Design/source context |
 | --- | --- |
-| [Real Estate: .graphify index reference](.graphify.md) | [Context](../../../../projects/real-estate/SOURCE-MAPPING.md#.graphify) |
+| [Real Estate: .graphify index reference](.graphify.md) | [Context](../../../../projects/real-estate/SOURCE-MAPPING.md) |
 | [Real Estate Activity Comments](activity-comments.md) | [Context](../../../../projects/real-estate/SOURCE-MAPPING.md#activity-comments) |
 | [Real Estate Analytics Core](analytics-core.md) | [Context](../../../../projects/real-estate/SOURCE-MAPPING.md#analytics-core) |
 | [Real Estate Analytics Google](analytics-google.md) | [Context](../../../../projects/real-estate/SOURCE-MAPPING.md#analytics-google) |
