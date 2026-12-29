@@ -27,7 +27,7 @@ jobs:
 
       - name: Compile documentation tools
         run: |
-          python -m py_compile tools/check_documentation.py tools/compact_module_specs.py tools/audit_documentation_coverage.py
+          python -m py_compile tools/check_documentation.py tools/compact_module_specs.py tools/audit_documentation_coverage.py tools/build_technology_module_plans.py
 
       - name: Validate local links and heading anchors
         run: |
