@@ -43,6 +43,7 @@ jobs:
         run: |
           python tools/compact_module_specs.py --apply | tee module-compaction-apply.txt
           python tools/build_technology_module_plans.py | tee native-adapter-plan-generation.txt
+          python tools/check_documentation.py --report documentation-link-report-after-generation.json
           git diff --check
           if ! git diff --quiet; then
             git config user.name "github-actions[bot]"
@@ -59,6 +60,7 @@ jobs:
           name: documentation-quality-reports
           path: |
             documentation-link-report.json
+            documentation-link-report-after-generation.json
             module-compaction-dry-run.txt
             module-compaction-apply.txt
             native-adapter-plan-generation.txt
