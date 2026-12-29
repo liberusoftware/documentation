@@ -288,3 +288,6 @@ Two further host-level issues were found in Boilerplate:
 
 
 The permission catalog gap is fleet-wide: Roles/Permissions and its Filament adapter are locked in 13 Composer hosts, but only CRM has `config/permissions.php`. The other twelve consumers are Boilerplate, Accounting ERP, Automation, Billing, Browser Game, Control Panel, Genealogy, Maintenance, Music DAW, Real Estate, SAP and Social Network. Resolve this in the package contract or require a validated host config in every consumer.
+
+
+A legacy `TeamsPermission` middleware in Organizations/Teams is not registered in Boilerplate production at the pinned ref, but its implementation is fail-open when there is no current team or when the expected permission is absent. It also expects colon-style permission names while the canonical PermissionCatalog mints underscore-style names. Retire it or rewrite it around the canonical authorization contract before any host wires it into routes.
