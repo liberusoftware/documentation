@@ -257,3 +257,15 @@ The inventory also found 30 local path-package rows: 27 product-owned Browser Ga
 - **P1-E5 — Re-home Real Estate localization fork:** owner: Real Estate + Localization package maintainers. Acceptance: generic behavior moved to canonical adapter or explicitly owned Filament adapter; remove same-name local fork; tests cover optional locale list and Filament UI.
 
 This completes the targeted Liberu package lock comparison, not the full third-party dependency audit. Non-Liberu transitive dependency security/version review remains outside this CSV and must be handled by each host's dependency/CI process.
+
+
+## 9. Additional adapter-boundary finding
+
+The integration packages need a further split/conformance pass. The `integrations` foundation package contains Filament resources but does not require Filament or declare a Filament presentation entry in its module manifest. Meta, SSO and Twilio integration packages also contain Filament resources without declaring Filament as a Composer dependency. Those three resource families import `App\\Filament\\Concerns\\EnforcesResourcePermissions`, which is not present in Boilerplate's production app tree at the pinned ref; a test-only `HostStubs.php` file supplies the trait.
+
+This is a hidden host dependency and a likely source of host-specific resource discovery failures. Move these resources into explicit Filament adapter packages, require the correct Filament version, and depend on a shared authorization contract rather than an undeclared `App\\` class.
+
+**Backlog addition — P1-F: split integration UI adapters**
+- **Owner:** Integrations package maintainer + Module Manager Filament maintainer.
+- **Dependencies:** shared authorization adapter contract and canonical plugin registry (P1-A).
+- **Acceptance:** provider-neutral integrations packages load without Filament installed; separate Filament adapters declare Filament dependencies, register resources through package plugin manifests, use no undeclared host `App\\` traits, and pass real host boot/authorization tests. Test stubs must not be the only provider of a required production class.
