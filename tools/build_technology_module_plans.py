@@ -200,6 +200,16 @@ def format_skel(skel: dict | None, fallback_name: str) -> str:
     return f'`{fallback_name}`'
 
 
+def repository_implementation_status(inventory: dict, family: str, repository: str) -> str:
+    family_inventory = inventory.get(family, {})
+    if repository in family_inventory.get('readme_only_repositories', []):
+        return 'README-only provisioned shell; no product source tree was present in the inspected default-branch root.'
+    if repository in family_inventory.get('source_scaffold_repositories', []):
+        if family in ('laravel-rust', 'laravel-go'):
+            return 'Shared Boilerplate source scaffold exists; this is not product-specific module implementation evidence.'
+        return 'Host application scaffold exists; product-specific capability implementation remains unverified.'
+    return 'No matching repository was verified in the source inventory; treat the host as unprovisioned until confirmed.'
+
 def render_source_evidence_block(
     ev: dict,
     include_routes: bool = True,
@@ -257,6 +267,7 @@ def main():
     skeletons_raw = json.loads((ROOT / 'architecture/module-skeleton-repositories.json').read_text())['repositories']
     skeleton_lookup = {(r['capabilityKey'], r['presentation']): r for r in skeletons_raw}
     nextjs_groups = json.loads((ROOT / 'architecture/nextjs-adapter-plans.json').read_text()).get('groups', {})
+    host_inventory = json.loads((ROOT / 'architecture/technology-implementation-status.json').read_text())['project_host_families']
 
     files_updated = 0
 
@@ -604,6 +615,60 @@ def main():
                 updated = upsert_block(orig, LAYER_START, LAYER_END, '\n'.join(fl_lines))
                 if updated != orig:
                     fl_path.write_text(updated)
+                    files_updated += 1
+
+            # 12. Rust, Go, Dart Desktop and Dart Mobile evidence plans
+            adapter_specs = [
+                ('laravel-rust', 'Laravel Rust', f'project-{slug}-laravel-rust', sk_rust,
+                 'Axum/Tokio/SQLx backend; publish the approved OpenAPI /api/v1 contract and reuse only supported presentation boundaries.'),
+                ('laravel-go', 'Laravel Go', f'project-{slug}-laravel-go', sk_go,
+                 'net/http/Chi/pgx backend; publish the approved OpenAPI /api/v1 contract and reuse only supported presentation boundaries.'),
+                ('dart-desktop', 'Dart Desktop', f'project-{slug}-dart-desktop', sk_dd,
+                 'Linux/macOS/Windows native client; consume typed API contracts and keep platform storage, lifecycle, keyboard/focus, files and printing in the desktop host.'),
+                ('dart-mobile', 'Dart Mobile', f'project-{slug}-dart-mobile', sk_dm,
+                 'iOS/Android native client; consume typed API contracts and keep secure storage, lifecycle, permissions, deep links and offline recovery in the mobile host.'),
+            ]
+            for layer, display, host_repository, skeleton_reference, boundary in adapter_specs:
+                adapter_path = ROOT / 'projects' / project / layer / f'{stem}.md'
+                adapter_path.parent.mkdir(parents=True, exist_ok=True)
+                if adapter_path.exists() and '<!-- documentation-kind: source-index -->' in adapter_path.read_text():
+                    continue
+                original = adapter_path.read_text() if adapter_path.exists() else f'# {title} — {display} adapter\n'
+                host_status = repository_implementation_status(host_inventory, layer, host_repository)
+                adapter_lines = [
+                    '## Source-backed domain contract and adapter status',
+                    '',
+                    f'**Domain module:** \`{domain_mod}\`',
+                    f'**Host repository:** [\`{host_repository}\`](https://github.com/liberusoftware/{host_repository})',
+                    f'**Host source status:** {host_status}',
+                    '',
+                    'The domain evidence below is observed in the pinned Laravel/PHP source mapping. It defines the behavior the adapter must preserve; it does not claim that this Rust, Go or Dart adapter already implements that behavior.',
+                    '',
+                    '### Declared capability scope',
+                    '',
+                ]
+                adapter_lines.extend(f'- **{safe(label)}**' for label in labels)
+                adapter_lines += [
+                    '',
+                    '### Adapter boundary',
+                    '',
+                    boundary,
+                    '',
+                    'Do not infer routes, DTO fields, database tables, screens or state transitions from the capability label. Derive transport fields from the versioned API schema and map only to observed domain actions, queries, policies and invariants. Where the source mapping has no evidence, record a proposed design separately and label it as proposed.',
+                    '',
+                    '### Required implementation and verification evidence',
+                    '',
+                    '- Pin the host and capability-module repository commit SHAs and list concrete source entry points.',
+                    '- Record request/response DTOs, validation, authorization, tenant context, idempotency, concurrency and error mappings.',
+                    '- Link capability-specific handlers/screens, repositories/services and tests; a manifest, registration constant or generated README is not implementation evidence.',
+                    '- Demonstrate contract, authorization, tenant-isolation, failure/retry, migration and end-to-end tests, with successful build/test logs.',
+                    '- Document configuration, secrets, observability, deployment, rollback and supported platform/runtime versions.',
+                    '',
+                ]
+                adapter_lines += render_source_evidence_block(ev, include_routes=(layer in ('laravel-rust', 'laravel-go')))
+                updated = upsert_block(original, LAYER_START, LAYER_END, '\n'.join(adapter_lines))
+                if updated != original:
+                    adapter_path.write_text(updated)
                     files_updated += 1
 
     print(f'Enriched {files_updated} module documents across all technologies and projects.')
