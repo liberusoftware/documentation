@@ -818,3 +818,33 @@ The path-package rows are backed by explicit root Composer path repositories:
 - Real Estate declares `modules/localization-core-livewire` as a path repository with `symlink: false`, confirming it packages a local fork rather than consuming the published adapter directly.
 
 This is a valid way to keep product modules local, but shared-package overrides need an explicit ADR, compatibility tests and an exit/migration path. A local path repository with the same Composer package name must never silently become an unreviewed long-lived fork.
+
+
+## 22. Roles/Permissions configuration and global User resource authorization
+
+### 22.1 Permission catalog reads a config file that is absent from Boilerplate
+
+At the pinned Boilerplate ref:
+- `PermissionCatalog` explicitly documents that it builds the catalog from `config/permissions.php` and reads `config('permissions.actions')`, `config('permissions.groups')` and `config('permissions.matrix.*')`.
+- `RolePermissionCatalog` reads the same configuration to populate the Filament Role Permission Builder.
+- The `roles-permissions` package has no `config/permissions.php`, does not merge a config file in `RolesPermissionsServiceProvider`, and Boilerplate's root `config/` directory has no `permissions.php`.
+- The package's own `PermissionCatalogTest`, `RoleConfigurationServiceTest` and `roles-permissions-filament` RoleResource test manually inject `config(['permissions' => ...])` in test setup.
+
+With no production config, `catalogPermissions()` and `RolePermissionCatalog::options()` receive empty groups/actions. The seeder then creates only the hard-coded default permissions and the role builder has no configurable feature permission options. Tests mask this because they always inject the missing config.
+
+**Required fix:** ship a documented package config or a host-owned config file, merge/publish it through the provider, and add a host-level test that boots the actual production config and asserts representative permissions are minted and visible in the role builder.
+
+### 22.2 Identity UserResource is intentionally global but its authorization must be platform-only
+
+`identity-core-filament` explicitly returns false from `UserResource::isScopedToTenant()`, with comments explaining that users can belong to multiple teams and do not have a single `team()` relation. The package and host tests assert that the resource is unscoped and that it can list users from another team. This is a legitimate platform-administration use case only if the resource is restricted to a platform-level privileged actor.
+
+The resource delegates authorization to the `UserPolicy` in `users-roles`, which checks abilities such as `ViewAny:User`. The Roles/Permissions provider has a Gate-before bypass for `PrivilegedActor::isSuperAdmin()`; Boilerplate's User model implements that contract. However, the current UserResource tests use `Gate::before(fn () => true)` and do not prove that a normal team administrator cannot view the global user list. A team-scoped permission accidentally granted for `ViewAny:User` could authorize an unscoped query.
+
+**Required fix/decision:** make the global User resource explicitly platform-super-admin-only, or implement a custom query constrained to the actor's owned/member teams. Add negative tests for ordinary team admins, managers, members and users with permissions in a different team; add positive tests for platform super-admins. Do not rely on the resource's unscoped query plus a generic team-scoped permission name.
+
+### 22.3 Authorization test gaps
+
+- Permission catalog tests manually set the missing config; add a production-config integration test.
+- User resource tests bypass Gate with `Gate::before(fn () => true)`; add real policy tests without a global Gate bypass.
+- Verify global/system roles (`team_id = null`) and team-scoped roles cannot be confused by the permission context middleware.
+- Verify the `PrivilegedActor` bypass is limited to the intended platform role and cannot be obtained by implementing the interface without an audited privileged identity source.
