@@ -239,7 +239,7 @@ The machine-readable inventory is committed at [`architecture/data/laravel-filam
 The inventory contains 2,662 rows, 1,771 distinct Liberu package names and 168 packages shared by at least two hosts. No direct Liberu requirement was missing from its host lockfile.
 
 The full comparison expands the initial version-drift list to eight packages:
-- `application`: v1.10.3 in Control Panel, CRM and Real Estate versus v2.1.1 in ten other product hosts.
+- `application`: v1.10.3 in Control Panel, CRM and Real Estate versus v2.1.1 in eleven other product hosts.
 - `identity-core-filament`: v1.8.3 versus v1.8.4.
 - `integrations`: Genealogy remains on v1.8.4 while other hosts use v1.15.3.
 - `localization-core-livewire`: Real Estate uses a divergent local path fork at v1.4.1.
