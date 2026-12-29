@@ -934,3 +934,6 @@ Two more category assignments should be reviewed:
 - `search-api` is category `presentation`, but its provider loads HTTP API routes/controllers. Consider `adapter` as the more precise transport boundary.
 
 These category changes do not change runtime behavior by themselves; they make package ownership, dependency rules and future automated validation accurate.
+
+
+Ecommerce needs a specific resolution: it has two `module_type: feature`, `default_enabled: false` provider adapters and its `TeamModuleOffers` page explicitly says global module on/off is handled by the Modules page. However, no `ModuleManagement::ABILITY` Gate is defined in the pinned host, so the Module Manager page fails closed and is inaccessible. `TeamModuleOffers` only controls whether already-booted definitions are offered to teams; it does not boot a default-disabled Composer module. Define the host Gate and test the global activation path, or explicitly make deployment configuration the only global activation mechanism and update the UI/docs to match.
