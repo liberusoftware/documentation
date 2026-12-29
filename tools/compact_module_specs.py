@@ -48,19 +48,20 @@ def main() -> None:
     parser.add_argument("--projects", type=Path, default=ROOT / "projects", help="projects directory")
     args = parser.parse_args()
     matched, skipped, changed = 0, 0, 0
-    for path in sorted(args.projects.glob("*/core/*.md")):
-        if path.name == "README.md":
-            continue
-        original = path.read_text(encoding="utf-8")
-        updated, reason = compact_candidate(original)
-        if updated is None:
-            skipped += 1
-            continue
-        matched += 1
-        print(f"{'UPDATED' if args.apply else 'WOULD UPDATE'} {path.relative_to(ROOT)}")
-        if args.apply:
-            path.write_text(updated, encoding="utf-8")
-            changed += 1
+    for layer in ("core", "api"):
+        for path in sorted(args.projects.glob(f"*/{layer}/*.md")):
+            if path.name == "README.md":
+                continue
+            original = path.read_text(encoding="utf-8")
+            updated, reason = compact_candidate(original)
+            if updated is None:
+                skipped += 1
+                continue
+            matched += 1
+            print(f"{'UPDATED' if args.apply else 'WOULD UPDATE'} {path.relative_to(ROOT)}")
+            if args.apply:
+                path.write_text(updated, encoding="utf-8")
+                changed += 1
     print(f"Matched {matched}; skipped {skipped}; written {changed}.")
     if not args.apply:
         print("Dry-run only. Review the list, then rerun with --apply and inspect the resulting diff.")
