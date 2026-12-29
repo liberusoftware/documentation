@@ -19,6 +19,7 @@ The JSON snapshot preserves the original generated coverage report for 16 projec
 | Project architecture | Banking and Music Label architecture documents were summaries | Expand bounded contexts, lifecycle, API, persistence, security, reliability and verification contracts. |
 | Audit format | This Markdown file contained raw JSON | Move the machine-readable snapshot to JSON and provide this human-readable summary. |
 | Generated module prose | Repeated generic checklists and mechanically interpolated feature matrices | Canonicalize shared rules in [module architecture](MODULES.md); per-module specifications should carry evidence-backed schemas, transitions, commands, events and adapter contracts. |
+| Technology implementation claims | Provisioned Rust/Go/Dart repositories do not consistently contain product source | See the [source-verified technology inventory](TECHNOLOGY-IMPLEMENTATION-STATUS.md); distinguish README-only hosts, scaffolds, module skeletons and verified implementations. |
 
 ## Validation
 
