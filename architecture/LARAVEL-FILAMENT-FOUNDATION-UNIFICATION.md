@@ -477,3 +477,81 @@ The private Liberu Platform host is a separate compatibility outlier at its pinn
 2. Pin or centrally constrain shared package versions through an approved dependency policy; do not mass-update lockfiles before adapter/core conformance is established.
 3. Add a fleet check that compares root Composer requirements, locked versions, source references, `dont-discover` providers and module manifest requirements.
 4. Keep product-specific packages out of the foundation package matrix unless they implement a genuinely shared contract.
+
+
+## 15. Canonical ownership and adapter contracts — 51-module inventory
+
+### 15.1 Boilerplate module taxonomy
+
+At the pinned Boilerplate ref, all 51 tracked modules fall into these declared categories:
+
+| Manifest category | Count | Module names |
+|---|---:|---|
+| foundation | 27 | `activity-comments`, `api-access`, `application`, `audit`, `currency-context`, `developer-experience`, `feature-flags`, `files-media`, `identity-core`, `import-export`, `integrations`, `jetstream-bridge`, `localization-core`, `notifications`, `observability`, `organizations-teams`, `profiles`, `roles-permissions`, `scheduler-queues`, `search`, `sessions-devices`, `settings`, `tenancy`, `theme-support`, `two-factor-authentication`, `users-roles`, `webhooks` |
+| capability | 1 | `analytics-core` |
+| adapter | 15 | `analytics-google`, `analytics-meta`, `identity-socialstream`, `integrations-google`, `integrations-imap-pop3`, `integrations-linkedin`, `integrations-mailchimp`, `integrations-meta`, `integrations-microsoft`, `integrations-sso`, `integrations-stripe`, `integrations-twilio`, `integrations-twitter`, `integrations-zernio`, `localization-mymemory` |
+| presentation | 8 | `identity-core-filament`, `localization-core-livewire`, `organizations-teams-filament`, `roles-permissions-filament`, `search-api`, `sessions-devices-filament`, `settings-filament`, `theme-support-livewire` |
+
+All 51 module manifests omit `module_type`, so the runtime treats all 51 as infrastructure. Forty-eight declare `default_enabled: true`; three declare false (`analytics-google`, `analytics-meta`, `localization-mymemory`). This confirms that manifest category and runtime switchability are separate dimensions; do not infer feature-toggle eligibility from the category.
+
+### 15.2 Composer-to-manifest conformance
+
+All 51 module Composer manifests were compared to their `module.json`:
+- `composer.json.name` is `liberusoftware/{module-name}`.
+- `composer.json.type` is `liberu-module`.
+- `composer.json.extra.liberu.name` matches the manifest name.
+- The Liberu package dependency constraints in Composer match `module.json.requires.packages` after the package-rename canonicalization used by Module Manager.
+
+No mismatches were found in these four metadata checks across the 51 modules. This is static metadata conformance only; it does not prove provider classes load, migrations run, package APIs behave correctly, or tests pass.
+
+### 15.3 Canonical owner/consumer rules for these modules
+
+For each of the 51 packages, the separately published `module-*` repository owns the package source, package version and release. The Boilerplate `modules/{name}` directory is the Composer-installed, tracked checkout at the version pinned in the host lockfile. Boilerplate owns application composition, required/disabled selection, panel configuration, shared host policies and deployment integration; it does not become a second owner of the package's domain logic.
+
+| Capability family | Canonical package owner(s) | Boundary |
+|---|---|---|
+| Application/module lifecycle | `application`, external `module-manager`, external `module-manager-filament` | Module Manager owns manifests, dependency resolution, activation and diagnostics; the host owns provider bootstrap, panel plugin composition and environment policy. |
+| Identity and user base | `identity-core`, `users-roles`, `profiles`, `sessions-devices`, `two-factor-authentication`, `identity-socialstream` | Identity Core owns provider-neutral authentication policy/events; Users/Roles owns the shared Laravel User base, generic user policy and role lookup helper; specialist adapters own Socialstream and UI integrations. |
+| Organizations, teams and tenancy | `organizations-teams`, `tenancy` | Organizations/Teams owns teams, membership, invitations and team policy; Tenancy owns tenant context/scoping primitives. Their current Jetstream/Filament/Spatie coupling must be separated as described in §13.6. |
+| Authorization | `roles-permissions` | Owns role/permission registry, contextual authorization and policy integration; Filament Shield integration is in `roles-permissions-filament`. |
+| Audit and security | `audit`, `api-access`, `webhooks` | Own audit events, API credentials/scopes/idempotency and webhook delivery/security; product domains emit facts through contracts. |
+| Operations and integration | `scheduler-queues`, `notifications`, `integrations` plus provider adapters | Own generic scheduling, queue and notification transport, integration connection contracts and provider-specific adapters; domain workflows remain in products. |
+| Localization and currency | `localization-core`, `currency-context`, `localization-mymemory` | Own locale/currency context and translation provider adapter; product-specific formatting/business rules remain in product domains. |
+| Search, analytics and observability | `search`, `search-api`, `analytics-core`, `analytics-google`, `analytics-meta`, `observability` | Own shared indexing/query contracts, analytics event pipeline and telemetry transport; product-specific entities and analytics meaning stay with product owners. |
+| Files and import/export | `files-media`, `import-export` | Own generic file/media lifecycle and transfer tooling; product-specific document meaning and validation stay with product domains. |
+| Settings, themes and flags | `settings`, `theme-support`, `theme-support-livewire`, `feature-flags` | Own generic configuration, theme resolution and feature-flag evaluation; product settings schema and entitlements remain with the product/host. |
+| Editorial and comments | `activity-comments` | Own generic activity/comment primitives only; CMS editorial workflow and Social Network posts/feeds remain product-owned. |
+| External provider adapters | `analytics-google`, `analytics-meta`, `integrations-*`, `localization-mymemory`, `identity-socialstream` | Own provider protocol integration and credential mapping; do not own the business process that invokes the provider. |
+| Framework presentation adapters | `*-filament`, `*-livewire` | Own panel pages/resources/widgets/actions/forms/tables and Livewire components; domain invariants and persistence stay in core packages. |
+
+The product-specific module families in Accounting, Billing, CRM, Real Estate, Social Network, Music, etc. remain owned by their respective product bounded contexts. A package's presence in a host dependency list does not transfer domain ownership to Boilerplate.
+
+### 15.4 Adapter implementation evidence
+
+The following adapter implementations were inspected beyond package metadata:
+- `identity-core-filament` registers `UserResource`; the resource obtains the user model from Laravel auth config and exposes user/role administration. Its Composer dependency on Roles/Permissions is consistent with the `roles` relationship it uses. It does not directly consume Identity Core classes, so its name/capability should be documented as a user-administration UI adapter rather than implying it implements the authentication core.
+- `organizations-teams-filament` registers `TeamResource` and binds the core `TeamJobNotifier` contract to a Filament implementation.
+- `roles-permissions-filament` extends Filament Shield's plugin and configures its tenant scoping behavior.
+- `settings-filament` registers `ManageSiteSettings` and depends on Settings + Theme Support.
+- `sessions-devices-filament` registers the `AccountSecurity` page and loads its views.
+- `localization-core-livewire` registers the `language-switcher` Livewire component.
+- `theme-support-livewire` registers the `theme-switcher` Livewire component.
+- `module-manager-filament` registers the Modules page and enforces the host's `manageModules` Gate for page access and mutation.
+
+Several service provider bodies are intentionally empty because the manifest declares a Filament plugin class and the host's `ModulePlugins` adapter registers that plugin. The plugin/resource classes are the actual UI implementation; an empty provider body alone is not evidence of an empty adapter.
+
+### 15.5 Documentation and naming drift in adapters
+
+- `identity-core-filament` Composer identity and manifest name are `liberusoftware/identity-core-filament` / `identity-core-filament`, but its README still documents `liberusoftware/identity-filament`, `/modules/identity-filament`, and the older repository name. The README also says disabled by default while the manifest says enabled by default.
+- `roles-permissions-filament` and `settings-filament` README files say disabled by default while their pinned manifests say `default_enabled: true`.
+- `module-manager` and `module-manager-filament` have the same README/manifest default-enabled mismatch noted in §13.3.
+- These docs must be generated or validated from the manifest/Composer metadata so installation instructions, package names and default behavior cannot drift independently.
+
+### 15.6 Users/Roles and Roles/Permissions ownership distinction
+
+The package comparison confirms these are related but distinct:
+- `users-roles` provides a reusable Laravel User base, `HasUserRoles`, `UserRoleLookup` (team-independent role lookup), and a generic User policy.
+- `roles-permissions` owns the permission registry, contextual roles/policies and the `PrivilegedActor` contract. Its provider grants the super-admin bypass only to actors implementing that contract.
+- Boilerplate's `App\\Models\\User` extends the Users/Roles base, implements `PrivilegedActor`, and composes Spatie/Jetstream/Filament contracts. This is an explicit host composition, not a second role engine.
+
+Keep the distinction in documentation and package requirements: Users/Roles owns the shared user-model integration; Roles/Permissions owns authorization semantics. Any cross-package contract should be declared as a stable interface rather than inferred from trait names.
