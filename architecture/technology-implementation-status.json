@@ -176,7 +176,8 @@
       "music-label"
     ],
     "liberu_platform_rust_go": "No project-liberu-official-laravel-rust or project-liberu-official-laravel-go repository was found in the connected repository search; these must be marked not provisioned rather than linked as existing.",
-    "classification": "The current source inventory and source-design mapping cover the 16 listed Laravel product repositories. They do not constitute a source-backed inventory for the additional Rust, Go or Dart host families."
+    "classification": "The current source inventory and source-design mapping cover the 16 listed Laravel product repositories. They do not constitute a source-backed inventory for the additional Rust, Go or Dart host families.",
+    "unmapped_scope_finding": "The inspected Laravel PHP/Filament and Laravel API roots for Banking, Healthcare and Music Label also contain README.md only. No source-backed extraction can be asserted for these three scopes from those repositories at the audited refs."
   },
   "verification_limits": [
     "No cargo build/test, go test, flutter analyze/test or deployment smoke test was run.",
@@ -184,5 +185,37 @@
     "The Dart host source status is classified as scaffold until capability-specific source and tests are linked.",
     "The module repository sample is not an exhaustive scan of every module repository.",
     "All source-backed module claims must cite a repository, immutable commit and concrete source/test paths."
-  ]
+  ],
+  "additional_project_scopes_without_source_mapping": {
+    "banking": {
+      "laravel_php_filament": {
+        "repository": "project-banking-laravel-php-filament",
+        "status": "README-only at root"
+      },
+      "laravel_api": {
+        "repository": "project-banking-laravel-api",
+        "status": "README-only at root"
+      }
+    },
+    "healthcare": {
+      "laravel_php_filament": {
+        "repository": "project-healthcare-laravel-php-filament",
+        "status": "README-only at root"
+      },
+      "laravel_api": {
+        "repository": "project-healthcare-laravel-api",
+        "status": "README-only at root"
+      }
+    },
+    "music-label": {
+      "laravel_php_filament": {
+        "repository": "project-music-label-laravel-php-filament",
+        "status": "README-only at root"
+      },
+      "laravel_api": {
+        "repository": "project-music-label-laravel-api",
+        "status": "README-only at root"
+      }
+    }
+  }
 }
