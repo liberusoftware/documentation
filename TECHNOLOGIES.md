@@ -46,8 +46,8 @@ Each product can have a dedicated API composition root for independently deploye
 | Nuxt 4 + Vue | Vue SSR applications, public sites and deliberate BFF layers | [Nuxt standard](standards/NUXT.md) |
 | React Native + Expo | iOS/Android clients consuming Liberu APIs | [Mobile architecture](architecture/MOBILE.md) |
 | Flutter + Dart | iOS/Android and optional desktop/web clients | [Flutter/Dart wayfinder](projects/wayfinders/mobile-flutter.md) |
-| Dart mobile | Separately versioned mobile application/release | [Dart mobile wayfinder](projects/wayfinders/dart-mobile.md) |
-| Dart desktop | Desktop application with keyboard/focus, window and printing requirements | [Dart desktop wayfinder](projects/wayfinders/dart-desktop.md) |
+| Dart Mobile | Separately versioned mobile application/release | [Dart Mobile wayfinder](projects/wayfinders/dart-mobile.md) · [implementation status](architecture/TECHNOLOGY-IMPLEMENTATION-STATUS.md) |
+| Dart Desktop | Desktop application with keyboard/focus, window and printing requirements | [Dart Desktop wayfinder](projects/wayfinders/dart-desktop.md) · [implementation status](architecture/TECHNOLOGY-IMPLEMENTATION-STATUS.md) |
 | Full-stack Rust | Axum/Tokio/SQLx host with Inertia 3 React/Vue reuse and API parity | [Rust standard](standards/LARAVEL-RUST.md) |
 | Full-stack Go | net/http/Chi/pgx host with Inertia 3 React/Vue reuse and API parity | [Go standard](standards/LARAVEL-GO.md) |
 | Vite | Shared asset compilation for Laravel, React/Inertia, Vue/Inertia and themes | [Theme architecture](standards/THEMES.md) |
