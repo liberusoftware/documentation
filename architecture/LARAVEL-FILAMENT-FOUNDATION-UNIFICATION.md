@@ -555,3 +555,32 @@ The package comparison confirms these are related but distinct:
 - Boilerplate's `App\\Models\\User` extends the Users/Roles base, implements `PrivilegedActor`, and composes Spatie/Jetstream/Filament contracts. This is an explicit host composition, not a second role engine.
 
 Keep the distinction in documentation and package requirements: Users/Roles owns the shared user-model integration; Roles/Permissions owns authorization semantics. Any cross-package contract should be declared as a stable interface rather than inferred from trait names.
+
+
+## 16. Additional activation and tenant-context security findings
+
+### 16.1 User tenant context is relation-load dependent
+
+At the pinned Tenancy ref, `TenantContext::forUser()` uses `$user->getRelationValue('currentTeam')`. That returns only an already-loaded relation; it does not lazy-load the relationship. Both `SetTenantContext` and `SetPermissionsTeamContext` call this method. The Tenancy tests manually call `setRelation('currentTeam', ...)` before asserting a tenant is resolved, so they do not cover the normal authenticated-user path where Laravel has loaded the user but not its `currentTeam` relation.
+
+Boilerplate's User model does not declare `$with = ['currentTeam']`. Standard auth retrieval therefore does not establish that relation automatically. Unless each host explicitly eager-loads it, API middleware can set a null tenant even when `current_team_id` is populated. Combined with the current no-context unscoped model behavior (§13.7), this creates a high-priority cross-tenant exposure risk in non-Filament requests.
+
+**Required fix/decision:** resolve the current team from a trusted current-team identifier or explicitly load and authorize the relationship. Add tests using a freshly retrieved authenticated user with an unloaded relation, both Sanctum and session guards, no current team, invalid team membership, and request termination. The middleware must fail closed for tenant-owned routes when a tenant is required.
+
+### 16.2 Tenant middleware guard inconsistency
+
+`SetTenantContext` reads only `auth('sanctum')->user()`; `SetPermissionsTeamContext` reads `auth('sanctum')->user() ?? $request->user()`. The two middleware can therefore establish different actor contexts on session-authenticated requests. Standardize actor resolution and ensure tenant context and Spatie permission-team context are set from the same verified actor and team.
+
+### 16.3 Database activation reads fail open on any exception
+
+`ModuleActivations::all()` catches every `Throwable` and returns an empty choices array. The comment explains the missing-table first-install case, but the same behavior also applies to connection errors, permission errors and other query failures. In those cases, previously saved disable choices are silently ignored and manifests' `default_enabled` values take over; a default-enabled module may be loaded despite an operator's stored disable choice.
+
+**Required fix/decision:** distinguish the expected first-migration/missing-table condition from operational database failures. Preserve first-install boot behavior explicitly, but fail closed or stop boot with a clear diagnostic when an existing activation store cannot be read. Add tests for missing table, unreachable DB, permission-denied query, corrupt row and successful persisted choice.
+
+### 16.4 Module activation and panel registration must share one resolved inventory
+
+The finding in §13.4 should be treated as a release blocker for feature-module switching: provider registration reads database activations, but `ModulePlugins::forPanel()` resolves only static config. Extract one application-scoped resolved inventory/selection service and make service-provider loading and every Filament panel consume the same effective selection. Do not duplicate the resolution algorithm in host presentation code.
+
+### 16.5 Permission context and privileged actor composition
+
+Boilerplate's User model explicitly implements `PrivilegedActor` and extends the Users/Roles base model, whose trait provides team-independent role lookup and `isSuperAdmin()`. The Roles/Permissions provider grants a Gate-before bypass only to this interface. This is a valid explicit composition, but all product hosts must prove that their authenticated model implements the contract or deliberately supply an equivalent adapter. The cross-team super-admin bypass must remain explicit, audited and covered by negative tests for ordinary administrators and users with roles in only another team.
