@@ -314,3 +314,10 @@ The pinned product-module search also found two real feature-module examples in 
 
 
 Ecommerce requires a specific Gate decision: it has two default-disabled feature adapters and its Team Module Offers page says global activation is handled by the Modules page, but no Module Manager Gate is defined. Team Module Offers only changes availability for already booted modules; it cannot boot a default-disabled package. Define the Module Manager Gate and test global activation, or document deployment config as the only global activation mechanism.
+
+
+## 11. Structural inventory of all 51 Boilerplate modules
+
+A recursive source-tree inventory (2,426 entries, not truncated) confirms every one of the 51 modules has Composer metadata, a module manifest, at least one provider class and at least one PHP test file. Fifty have a README; Tenancy does not. Twenty-two contain migrations. Eleven modules have only one PHP test file (Files/Media and ten provider-specific integration adapters). Four modules contain Filament resources under `src/Filament` despite missing declared Filament dependencies/presentation entries, reinforcing the adapter-boundary finding.
+
+The machine-readable structural inventory is [`architecture/data/boilerplate-module-structure-inventory.csv`](data/boilerplate-module-structure-inventory.csv). This is a structural footprint, not a quality or test-coverage verdict; package behavior, migration reversibility and public API compatibility still require code review and CI.
