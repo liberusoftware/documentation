@@ -855,3 +855,16 @@ The resource delegates authorization to the `UserPolicy` in `users-roles`, which
 The lock inventory confirms `liberusoftware/roles-permissions` and `roles-permissions-filament` are installed in 13 Composer hosts. A pinned path check for `config/permissions.php` found it only in CRM; it is absent in the other 12 consumers: Boilerplate, Accounting ERP, Automation, Billing, Browser Game, Control Panel, Genealogy, Maintenance, Music DAW, Real Estate, SAP and Social Network.
 
 This is therefore a shared-package integration requirement missing from twelve hosts, not just a Boilerplate local omission. Either ship/publish a canonical default config from the package or make each host provide a required config with a validation command. The package should fail validation with a clear error rather than silently producing an empty catalog.
+
+
+### 22.5 Legacy TeamsPermission middleware is fail-open and not wired in Boilerplate
+
+`organizations-teams/src/Http/Middleware/TeamsPermission.php` was inspected. At the pinned Boilerplate ref, no production registration/use of this middleware was found; references are limited to the package and tests. The adjacent `SetPermissionsTeamContext` class is only a thin compatibility subclass of the Tenancy middleware, so Tenancy remains the canonical owner of Spatie team context.
+
+If `TeamsPermission` is ever registered, it has unsafe fail-open branches:
+- no current team returns `$next($request)`;
+- a route without a matching resource action returns `$next($request)`;
+- if the derived permission does not exist, it returns null and allows the request;
+- it expects colon-style names such as `view:Contact`, while `PermissionCatalog` mints snake-case names such as `view_contact`.
+
+Its tests manually create colon-style permissions, so they do not prove compatibility with the canonical permission catalog. Retire this middleware or rewrite it to use the shared authorization contract and fail closed for protected routes. Do not treat it as an active production vulnerability in Boilerplate without evidence that a host registers it.
