@@ -311,3 +311,6 @@ CI validation coverage is also uneven: only Ecommerce and SAP run `php artisan m
 
 
 The pinned product-module search also found two real feature-module examples in Ecommerce: `ecommerce-dropxl` and `ecommerce-printful`. Both are optional provider adapters, `module_type: feature`, `default_enabled: false`, and depend on provider-neutral `ecommerce-contracts`. This is a useful global-package/tenant-availability pattern. The complete product-module manifest inventory remains part of P1-B; do not assume these are the only feature modules until that inventory is complete.
+
+
+Ecommerce requires a specific Gate decision: it has two default-disabled feature adapters and its Team Module Offers page says global activation is handled by the Modules page, but no Module Manager Gate is defined. Team Module Offers only changes availability for already booted modules; it cannot boot a default-disabled package. Define the Module Manager Gate and test global activation, or document deployment config as the only global activation mechanism.
