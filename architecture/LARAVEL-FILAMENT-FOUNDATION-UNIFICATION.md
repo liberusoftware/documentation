@@ -875,3 +875,18 @@ Its tests manually create colon-style permissions, so they do not prove compatib
 A pinned code-search pass confirms all 13 hosts that install `liberusoftware/roles-permissions` have a host User model implementing `PrivilegedActor` (Boilerplate, Accounting ERP, Automation, Billing, Browser Game, Control Panel, CRM, Genealogy, Maintenance, Music DAW, Real Estate, SAP and Social Network). Ecommerce does not install Roles/Permissions and is not counted.
 
 This is a positive conformance result: the global super-admin Gate-before contract is implemented consistently across current Roles/Permissions consumers. It does not remove the need to test the actual UserResource policy and global query boundary, nor does it repair the missing permission catalog config in twelve of those hosts.
+
+
+### 16.6 Fleet verification of currentTeam loading and middleware registration
+
+A pinned pass over all 13 User models in hosts that consume Roles/Permissions found:
+- each defines a `currentTeam()` relationship backed by `current_team_id`;
+- none declares `$with = ['currentTeam']` or another eager-load for that relationship.
+
+A production-code search for the Tenancy middleware shows CRM is the only inspected host explicitly registering both `SetTenantContext` and `SetPermissionsTeamContext` in `bootstrap/app.php`:
+- API middleware prepends both before route-model binding;
+- web middleware appends `SetPermissionsTeamContext`.
+
+This makes the unloaded-relation defect directly relevant to CRM's API and web context setup. In the other twelve consumers, no equivalent host-level registration was found in the searched source; their Filament tenant middleware may provide panel context, but non-Filament API/queue/console paths need an explicit context proof. Do not assume the middleware is active merely because the package is installed.
+
+The CRM registration order is deliberate (API context before route-model binding), but it does not fix the relation-loading defect. `SetTenantContext` resolves only `auth('sanctum')->user()`; `SetPermissionsTeamContext` falls back to `$request->user()`. Both then call the same relation-load-dependent `TenantContext::forUser()`.
