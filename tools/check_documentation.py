@@ -12,7 +12,7 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 FENCE = chr(96)
 INLINE_LINK = re.compile(r'!?\[[^\]\n]*\]\((<[^>]+>|[^\s)]+)(?:\s+"[^"]*")?\)')
-REFERENCE_USE = re.compile(r'!?\[[^\]\n]+\]\[([^\]\n]*)\]')
+REFERENCE_USE = re.compile(r'!?\[([^\]\n]+)\]\[([^\]\n]*)\]')
 REFERENCE_DEF = re.compile(r'^\s{0,3}\[([^\]]+)\]:\s*<?(\S+?)>?\s*(?:["\'(].*?[\)"\'])?\s*$', re.M)
 HTML_ANCHOR = re.compile(r'<(?:a\b[^>]*\bid=["\']([^"\']+)["\']|[^>]+\bid=["\']([^"\']+)["\'])', re.I)
 HEADING = re.compile(r'^ {0,3}(#{1,6})\s+(.+?)\s*#*\s*$', re.M)
@@ -79,7 +79,7 @@ def main():
                                            'line': content[:match.start()].count('\n') + 1})
 
         for match in REFERENCE_USE.finditer(content):
-            label = (match.group(1) or match.group(0)[1:-1]).strip().lower()
+            label = (match.group(2) or match.group(1)).strip().lower()
             if label not in refs:
                 broken_references.append({'page': str(page.relative_to(ROOT)), 'reference': label,
                                           'line': content[:match.start()].count('\n') + 1})
